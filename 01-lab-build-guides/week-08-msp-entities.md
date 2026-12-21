@@ -21,3 +21,12 @@ Entity creation verified by screenshot. Guided initial task; subsequent entities
 ## Client requester authorisation
 
 Created fictional Oakwood requester with GLPI internal authentication. Initial authorisations included Root entity and Oakwood Accounting Self-Service. Removed unnecessary Root authorisation after guidance. Reopened user authorisations; one row remained, Oakwood Accounting Self-Service, no recursive indicator shown. Successful separate-session login screenshot displayed Self-Service portal and Oakwood Accounting context with ticket submission and limited menu options. Default entity/profile fields not separately rechecked; cross-client ticket visibility remains to be tested. Guided. No credentials included.
+
+## Customer-specific SLA troubleshooting – ticket #14
+
+21 December 2026. Fictional accounting customer reported a network printer offline, affecting invoice printing for three employees. Trainee classified Incident, Medium impact, High urgency and High priority; assigned the lab administrator. Screenshot verified ticket #14 and customer entity. Category unavailable. Triage assessment 9/10.
+
+- Investigation: root-level P2 SLAs absent in manual ticket dropdown. Individual SLA child-entity control was read-only and described as inherited. Enabled child entities on parent MSP Standard SLA with guidance; existing SLA still showed unchecked and ticket dropdown remained empty. Trainee identified association with entity scope. Exact reason for failed inheritance remains unverified.
+- Guided workaround: switched active entity to accounting customer, created customer-specific service level using MSP Standard Support calendar, added P2 TTO 30 minutes and TTR 8 hours. Ticket temporarily absent in Root-only view; switched to Root entity (tree structure), recovered ticket and assigned customer-specific SLAs.
+- Verification: screenshot shows both SLAs attached, TTO 22 December 2026 09:08 and TTR 22 December 2026 16:38, Processing (assigned). Requester follow-up requesting an update visible. Automatic assignment and printer restoration remain unverified. Time not measured; screenshots retained privately.
+- Learning: check both active entity scope and agreement visibility before assigning ticket service levels. Customer-specific configuration restored manual assignment in this lab. Guided troubleshooting with trainee identifying entity association.
