@@ -35,3 +35,8 @@ Created fictional Oakwood requester with GLPI internal authentication. Initial a
 ## Automatic customer SLA assignment
 
 Created rule #99 at Root by mistake; duplicate High-priority criterion conflicted with existing root P2 rule. Advised deactivation; final inactive status not separately verified. Switched to customer entity and created rule #101, active, Add / Update, Priority is High, assign customer P2 TTO and TTR. Positive test ticket #17 (simulated account disabled) shows High urgency, Medium impact, High priority and both customer SLAs attached after instructed creation without manual selection. TTO 22 December 09:30, TTR 23 December 09:00. Configuration and result verified by screenshots; method of assignment inferred from the instructed test, not audited via history. Guided correction of rule scope. Root and cross-client negative tests pending. No actual account repair performed.
+
+
+### Cross-customer SLA test
+
+Created High-priority test ticket #18 under Greenfield Healthcare (simulated payment workstation network failure). High urgency and High impact, High priority. Screenshot shows standard P2 High TTO (22 December 09:30) and TTR (23 December 09:00), with early warnings, rather than Oakwood-specific SLAs. Negative test passed for this customer and priority. This also demonstrates root standard SLA assignment can occur in this customer scope; original manual dropdown inheritance issue remains unexplained. No actual outage or repair tested. Requester ticket data isolation remains pending. Goal-only test independently executed.
