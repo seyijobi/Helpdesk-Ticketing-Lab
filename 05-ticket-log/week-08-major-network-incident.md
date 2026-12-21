@@ -10,3 +10,7 @@ Company-wide network outage, Incident, Very high impact and urgency, Major prior
 
 ## Next step
 Confirm escalation recipient and applicable SLA, investigate the simulated fault, keep requester informed and verify restoration before closure.
+
+## Escalation assignment
+
+Network Support group was unavailable initially. Trainee created it under Administration > Groups with assignment enabled and added the group to ticket #2 alongside the existing technician. Screenshot confirms group and technician both assigned, ticket remains Processing (assigned) and Major. Group membership, notification receipt, technical acceptance and resolution not verified. Next update due approximately 30 minutes after acknowledgement. Guided.
