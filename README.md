@@ -22,5 +22,7 @@ Open Event Viewer > Windows Logs > System. Filter around the reported time, insp
 
 - [Major incident triage and acknowledgement](05-ticket-log/week-08-major-network-incident.md) (21 December 2026, categorisation and acknowledgement verified; escalation pending).
 
+- [Multi-client entity setup](01-lab-build-guides/week-08-msp-entities.md) (five fictional client entities verified).
+
 ## Evidence status
 The template is illustrative. Individual ticket records and platform-specific experience require supporting evidence before publication.
