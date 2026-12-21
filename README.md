@@ -18,5 +18,9 @@ Log the reported symptom, record impact and urgency, classify the issue, investi
 ## Knowledge base example: Windows fault investigation
 Open Event Viewer > Windows Logs > System. Filter around the reported time, inspect event source and ID, correlate with symptoms and record findings. An error alone does not establish root cause.
 
+## Week 8 GLPI practical exercise
+
+- [Major incident triage and acknowledgement](05-ticket-log/week-08-major-network-incident.md) (21 December 2026, categorisation and acknowledgement verified; escalation pending).
+
 ## Evidence status
 The template is illustrative. Individual ticket records and platform-specific experience require supporting evidence before publication.
