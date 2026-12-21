@@ -45,3 +45,5 @@ Created High-priority test ticket #18 under Greenfield Healthcare (simulated pay
 ## Requester data isolation
 
 Customer requester signed into Self-Service using the accounting entity. Screenshot showed one visible ticket, #14 (office printer unavailable); the test healthcare ticket #18 was absent. With guidance, opened the direct URL for ticket #18 in the same requester session. Trainee reported GLPI returned a no-permission warning while retaining the requester session. Positive list visibility verified by screenshot; negative direct access denial reported, screenshot not supplied. This tests the specified cross-customer ticket for this requester only. Guided direct access test, independent execution. Actual printer restoration pending.
+
+Follow-up screenshot confirms Self-Service Oakwood session displayed permission denial after the instructed direct ticket access test. Denial evidence now supplied; URL itself is outside the screenshot. Test assessment 10/10. Screenshot retained privately.
