@@ -40,3 +40,8 @@ Created rule #99 at Root by mistake; duplicate High-priority criterion conflicte
 ### Cross-customer SLA test
 
 Created High-priority test ticket #18 under Greenfield Healthcare (simulated payment workstation network failure). High urgency and High impact, High priority. Screenshot shows standard P2 High TTO (22 December 09:30) and TTR (23 December 09:00), with early warnings, rather than Oakwood-specific SLAs. Negative test passed for this customer and priority. This also demonstrates root standard SLA assignment can occur in this customer scope; original manual dropdown inheritance issue remains unexplained. No actual outage or repair tested. Requester ticket data isolation remains pending. Goal-only test independently executed.
+
+
+## Requester data isolation
+
+Customer requester signed into Self-Service using the accounting entity. Screenshot showed one visible ticket, #14 (office printer unavailable); the test healthcare ticket #18 was absent. With guidance, opened the direct URL for ticket #18 in the same requester session. Trainee reported GLPI returned a no-permission warning while retaining the requester session. Positive list visibility verified by screenshot; negative direct access denial reported, screenshot not supplied. This tests the specified cross-customer ticket for this requester only. Guided direct access test, independent execution. Actual printer restoration pending.
