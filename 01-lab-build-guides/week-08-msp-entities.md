@@ -79,3 +79,5 @@ Separate practical WIN11-01 exercise: inspected Microsoft Print to PDF local por
 ## Customer computer inventory
 
 23 December 2026. Trainee created fictional computer OAK-PC-001 (asset ID 1) under Oakwood Accounting after correcting active entity scope to make assigned requester available. Saved screenshot verifies Finance Office, in-use status, Desktop, Dell OptiPlex 7010, fictional serial LAB-OAK-001, inventory OAK-0001, assigned customer user and technician. Child entities unchecked. Guided setup; independently populated reference fields. Operating system and component specifications not verified. Ticket association pending. Time not measured.
+
+23 December: Linked affected customer workstation OAK-PC-001 to printer incident #14. Initial selection showed an unsaved association; after saving, ticket Items lists the computer and asset Tickets tab count is 1. Actual printer asset not registered; workstation is related affected equipment. Guided. Ticket remains assigned and unresolved.
