@@ -91,3 +91,8 @@ Separate practical WIN11-01 exercise: inspected Microsoft Print to PDF local por
 ## Week 8 first knowledge assessment
 
 23 December 2026. Independent responses scored 29/50 (58%): impact/urgency/priority 6, TTO/TTR 5, entity isolation 6, rejected email diagnosis 4, Solved/Closed 8. Strengths: impact, TTO, entity segmentation and customer acceptance. Corrections: urgency describes time sensitivity; priority derives from impact and urgency, then SLA targets apply. TTR means Time to Resolve, distinct from first response. Customer isolation requires requester profile and entity authorisation with no unrelated access; verify direct access denial. Email diagnosis requires receiver results, sender matching, routing rule order and destination. Solved means solution recorded, awaiting acceptance or closure workflow; closed may follow acceptance or configured automatic closure. Targeted independent retest and weekly reflection pending. Practical milestones completed with guidance; original Daniel authorisation and standard-user PDF output remain unresolved, scheduler not verified.
+
+
+### Week 8 targeted retest
+
+22/30 (73%): SLA scenario 8/10 (correct impact, urgency, TTR and escalation; confused first response with ownership); rejected email 8/10 (destination, rule order and routing criteria; sender authorisation omitted); access control 6/10 (unnecessary Root for requester and recursion not explicit). After feedback, trainee correctly explained that least privilege restricts access to customer data required for the role. Guided clarification, 9/10 for principle explanation; Oliver's recursive access rationale supplied by instructor. Initial and retest scores retained separately. Weekly reflection pending.
